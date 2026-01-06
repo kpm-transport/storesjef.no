@@ -1,0 +1,69 @@
+{
+  "workbench.colorTheme": "Default Dark+",
+  "workbench.colorCustomizations": {
+    // Title Bar - Deep blue with silver text
+    "titleBar.activeBackground": "#0a1628",
+    "titleBar.activeForeground": "#c0d0e8",
+    "titleBar.inactiveBackground": "#060d18",
+    "titleBar.inactiveForeground": "#708090",
+
+    // Activity Bar - Dark navy with silver-blue accents
+    "activityBar.background": "#0a1422",
+    "activityBar.foreground": "#a8c0e0",
+    "activityBar.activeBorder": "#5090d0",
+    "activityBarBadge.background": "#4080c8",
+    "activityBarBadge.foreground": "#ffffff",
+
+    // Sidebar - Deep blue-black with silver text
+    "sideBar.background": "#0c1520",
+    "sideBar.foreground": "#c8d4e4",
+    "sideBarTitle.foreground": "#a0c0e8",
+    "sideBarSectionHeader.background": "#0a1628",
+    "sideBarSectionHeader.foreground": "#90b8e0",
+
+    // Status Bar - Bright steel blue
+    "statusBar.background": "#2060a8",
+    "statusBar.foreground": "#e8f0ff",
+    "statusBar.debuggingBackground": "#3080d0",
+    "statusBar.debuggingForeground": "#ffffff",
+    "statusBar.noFolderBackground": "#1a4878",
+
+    // Editor - Very dark with subtle blue saturation
+    "editor.background": "#080c12",
+    "editor.foreground": "#d0dce8",
+    "editor.lineHighlightBackground": "#1a2840aa",
+    "editor.selectionBackground": "#4080c855",
+    "editorCursor.foreground": "#60a0e0",
+
+    // Tabs
+    "tab.activeBackground": "#0a1628",
+    "tab.activeForeground": "#c0d8f0",
+    "tab.activeBorder": "#5090d0",
+    "tab.inactiveBackground": "#0a1420",
+    "tab.inactiveForeground": "#6080a0",
+    "tab.border": "#0a1420",
+
+    // Panel (Terminal, Output, etc.)
+    "panel.background": "#0a1420",
+    "panel.border": "#1a3050",
+    "panelTitle.activeBorder": "#5090d0",
+    "panelTitle.activeForeground": "#a0c8f0",
+
+    // Lists and trees
+    "list.activeSelectionBackground": "#2060a888",
+    "list.activeSelectionForeground": "#ffffff",
+    "list.hoverBackground": "#1a284066",
+    "list.focusBackground": "#2060a866",
+
+    // Input fields
+    "input.background": "#0c1520",
+    "input.border": "#2a4060",
+    "input.foreground": "#d0dce8",
+    "focusBorder": "#5090d0",
+
+    // Scrollbar
+    "scrollbarSlider.background": "#4080c833",
+    "scrollbarSlider.hoverBackground": "#4080c866",
+    "scrollbarSlider.activeBackground": "#4080c8aa"
+  }
+}
